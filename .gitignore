@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Vivado generated files and local hardware exports
+.Xil/
+*.jou
+*.log
+*.bit
+*.xsa
+*.dcp
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.sim/
+# PetaLinux generated images and build artifacts
+build/
+images/linux/
+*.bsp
+*.wic
+*.wic.gz
+BOOT.BIN
+image.ub
+# Local HDL simulation
+led_sim
+*.vcd
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp

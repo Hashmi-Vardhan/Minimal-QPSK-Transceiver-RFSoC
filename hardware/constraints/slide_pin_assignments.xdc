@@ -1,0 +1,18 @@
+# Transcribed from slides 43–44. Historical reference ONLY.
+# Slides name Zybo Z7-20 and PYNQ-Z2 inconsistently. Verify board and master XDC before use.
+set_property PACKAGE_PIN R14 [get_ports {leds_4bits[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {leds_4bits[0]}]
+set_property PACKAGE_PIN P14 [get_ports {leds_4bits[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {leds_4bits[1]}]
+set_property PACKAGE_PIN N16 [get_ports {leds_4bits[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {leds_4bits[2]}]
+set_property PACKAGE_PIN M14 [get_ports {leds_4bits[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {leds_4bits[3]}]
+set_property PACKAGE_PIN D19 [get_ports {btns_4bits[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {btns_4bits[0]}]
+set_property PACKAGE_PIN D20 [get_ports {btns_4bits[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {btns_4bits[1]}]
+set_property PACKAGE_PIN L20 [get_ports {btns_4bits[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {btns_4bits[2]}]
+set_property PACKAGE_PIN L19 [get_ports {btns_4bits[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {btns_4bits[3]}]
